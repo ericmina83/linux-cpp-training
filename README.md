@@ -52,7 +52,7 @@ Each exercise folder holds its source, a `CMakeLists.txt` (or a kernel `Makefile
 ## How work is submitted
 
 1. Each exercise has a GitHub issue with the goal, what to build, what to measure, and the questions to answer.
-2. Work on one branch per exercise, named after the folder, for example `ex/02-own-cp`.
+2. Work on one branch per exercise, branched off `main` and named after the folder, for example `ex/02-own-cp`. Week 0 uses `ex/00-setup`. Each issue names its branch.
 3. Open a pull request that closes the issue. The exercise README must include the measured numbers and the explanation.
 4. The pull request is reviewed in English before merging.
 
