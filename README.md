@@ -9,8 +9,8 @@ All code here is written from scratch for this repo.
 
 | Week | Dates | Topic |
 | --- | --- | --- |
-| 0 | Dec 25 – Dec 27, 2026 | Environment: CMake, GoogleTest, gdb, strace |
-| 1 | Dec 28 – Jan 3 | Modern C++: RAII, move semantics, smart pointers, STL |
+| 0 | Dec 25 – Dec 29, 2026 | Environment: CMake, GoogleTest, gdb, strace |
+| 1 | Dec 30 – Jan 3 | Modern C++: RAII, move semantics, smart pointers, STL |
 | 2 | Jan 4 – Jan 10 | Linux system programming: processes, file descriptors, pipes, signals |
 | 3 | Jan 11 – Jan 17 | Concurrency: threads, locks, atomics, the memory model |
 | 4 | Jan 18 – Jan 24 | Networking and tooling: sockets, epoll, perf, sanitizers |
